@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furnitur — Furniture Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SITE HEADER -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="https://cdn-icons-png.flaticon.com/512/2662/2662181.png" width="22">
+                <span>FURNITUR™</span>
+            </div>
+            <div class="search-wrap">
+                <input type="text" placeholder="Furniture">
+            </div>
+            <nav class="nav-links">
+                <a href="#">HOME</a>
+                <a href="#">SHOP ▾</a>
+                <a href="#">BLOG</a>
+                <a href="#">ABOUT US</a>
+            </nav>
+            <div class="header-actions">
+                <span>♡ LOVE</span>
+                <span>🛒 CART</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="breadcrumb">Home / <strong>Furniture</strong></div>
+
+    <div class="page-container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h3 class="side-title">CATEGORY</h3>
+            <div class="filter-group">
+                <div class="filter-header">FURNITURE <span>−</span></div>
+                <ul class="side-list">
+                    <li>Chair</li>
+                    <li>Sofa</li>
+                    <li>Couch</li>
+                    <li>Desk</li>
+                    <li>Lamp</li>
+                </ul>
+            </div>
+            <div class="filter-header">SHIPPING <span>+</span></div>
+            <div class="filter-header">ALL PRODUCT <span>+</span></div>
+
+            <h3 class="side-title" style="margin-top: 30px;">SHOP BY</h3>
+            <div class="filter-group">
+                <div class="filter-header">MATERIALS <span>−</span></div>
+                <ul class="facet-list">
+                    <li>Bronze <span>(08)</span></li>
+                    <li>Oak wood <span>(12)</span></li>
+                    <li>Stainless metal <span>(36)</span></li>
+                    <li>Titanium <span>(04)</span></li>
+                    <li>Alloy <span>(08)</span></li>
+                    <li>Ceramic <span>(17)</span></li>
+                </ul>
+            </div>
+            <div class="filter-group">
+                <div class="filter-header">PRICE <span>−</span></div>
+                <input type="range" class="slider">
+                <div class="price-row">
+                    <span>$0 - $2000</span>
+                    <button class="btn-apply">Apply</button>
+                </div>
+            </div>
+            <div class="filter-header">SIZE <span>−</span></div>
+            <div class="filter-header">COMPARE <span>−</span></div>
+        </aside>
+
+        <!-- CONTENT AREA -->
+        <main class="main-content">
+            <!-- HERO SECTION (Blue Chair Section) -->
+            <section class="hero-box">
+                <div class="hero-image">
+                    <img src="https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Furniture">
+                </div>
+                <div class="hero-text">
+                    <p class="small-cap">WELCOME TO OUR</p>
+                    <h1>FUNITURE<br>GALLERY</h1>
+                    <p class="border-top-cap">BROWSE OUR SELECTIONS</p>
+                    <p class="hero-desc">Lorem ipsum dolor sit amet consectetur. Faucibus quis auctor sed turpis tincidunt tristique.</p>
+                </div>
+            </section>
+
+            <div class="title-row">
+                <h2>RESULT FOR “ FURNITURE ”</h2>
+            </div>
+
+            <!-- TOOLBAR -->
+            <div class="toolbar">
+                <div class="t-left">
+                    <button class="onsale">ON SALE</button>
+                    <span class="sort-text">Short by: <strong>Default ▾</strong></span>
+                </div>
+                <div class="t-right">
+                    <div class="view-icons">
+                        <span class="v-list">☰</span>
+                        <span class="v-grid active">▤</span>
+                    </div>
+                    <span class="result-count">SHOWED 1 - 9 OF 30 PRODUCTS</span>
+                </div>
+            </div>
+
+            <!-- PRODUCT GRID -->
+            <div class="product-grid" id="mainGrid">
+                <!-- Data will be loaded here via JS -->
+            </div>
+
+            <!-- FEATURED BRONZE LIGHT BANNER -->
+            <section class="bronze-banner">
+                <div class="b-info">
+                    <h3>MORDERN BRONZE HANGING LIGHT</h3>
+                    <div class="stars">★★★★★</div>
+                    <div class="price-stack">
+                        <span class="p-old">$3252.41</span>
+                        <div class="p-new">$2352.41 <span class="tag-red">-30%</span></div>
+                    </div>
+                </div>
+                <div class="b-img">
+                    <img src="https://images.pexels.com/photos/13613289/pexels-photo-13613289.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bronze Light">
+                </div>
+            </section>
+
+            <!-- PAGINATION -->
+            <div class="pagination-area">
+                <div class="pages">
+                    <button class="active">01</button>
+                    <button>02</button>
+                    <button>03</button>
+                    <button>‹</button>
+                    <button class="p-next">›</button>
+                </div>
+                <span class="result-count">SHOWED 1 - 9 OF 30 PRODUCTS</span>
+            </div>
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="f-grid">
+            <div class="f-col">
+                <h5>CUSTOMER SERVICE</h5>
+                <ul><li>Help & FAQs</li><li>Return & Refund</li><li>Shipping Policy</li></ul>
+            </div>
+            <div class="f-col">
+                <h5>COMPANY</h5>
+                <ul><li>About us</li><li>Contact Us</li><li>Privacy Policy</li></ul>
+            </div>
+            <div class="f-col">
+                <h5>HELP CENTER</h5>
+                <ul><li>Order Information</li><li>Shipping Options</li><li>Payment</li></ul>
+            </div>
+            <div class="f-col">
+                <h5>RETURN & WARRANTY</h5>
+                <ul><li>Returns & Exchange</li><li>Warranty Policy</li></ul>
+            </div>
+        </div>
+        <div class="f-bottom">
+            <p>Furnitur © Copyright 2020, Inc. All rights reserved</p>
+            <div class="f-socials">f t i p</div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
